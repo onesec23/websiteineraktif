@@ -12,6 +12,7 @@ import BankMateri from "./pages/BankMateri";
 import FGCabang from "./pages/FGCabang";
 import DutaGenRe from "./pages/DutaGenRe";
 import PIKR from "./pages/PIKR";
+import PIKRDetail from "./pages/PIKRDetail";
 import Impact from "./pages/Impact";
 
 function App() {
@@ -27,6 +28,7 @@ function App() {
           <Route path="/fg-cabang" element={<FGCabang />} />
           <Route path="/duta-genre" element={<DutaGenRe />} />
           <Route path="/pik-r" element={<PIKR />} />
+          <Route path="/pik-r/:slug" element={<PIKRDetail />} />
           <Route path="/impact" element={<Impact />} />
         </Routes>
         <Footer />
