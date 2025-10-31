@@ -21,22 +21,8 @@ const Navbar = () => {
     { name: 'Profil GenRe', path: '/profil' },
     { name: 'Kepengurusan', path: '/kepengurusan' },
     { name: 'Bank Materi', path: '/bank-materi' },
-    {
-      name: 'FG Cabang',
-      path: '/fg-cabang',
-      dropdown: [
-        { name: 'Ketua Cabang', path: '/fg-cabang#ketum' },
-        { name: 'SK GenRe Kab/Kota', path: '/fg-cabang#sk' }
-      ]
-    },
-    {
-      name: 'Duta GenRe',
-      path: '/duta-genre',
-      dropdown: [
-        { name: 'Duta Provinsi', path: '/duta-genre#provinsi' },
-        { name: 'Duta Kabupaten/Kota', path: '/duta-genre#kabupaten' }
-      ]
-    },
+    { name: 'FG Cabang', path: '/fg-cabang' },
+    { name: 'Duta GenRe', path: '/duta-genre' },
     { name: 'PIK-R', path: '/pik-r' },
     { name: 'Impact', path: '/impact' }
   ];
